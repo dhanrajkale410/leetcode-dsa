@@ -24,6 +24,7 @@ public:
             if(bloom[i] <= day) {
                 count++;
             }
+            
             else {
                 noB += (count / k);
                 count = 0;
