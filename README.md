@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0035-search-insert-position) |
+| [0410-split-array-largest-sum](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0875-koko-eating-bananas) |
@@ -17,6 +18,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0069-sqrtx) |
+| [0410-split-array-largest-sum](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0875-koko-eating-bananas) |
@@ -41,4 +43,16 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0013-roman-to-integer) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0410-split-array-largest-sum](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0410-split-array-largest-sum) |
+## Greedy
+|  |
+| ------- |
+| [0410-split-array-largest-sum](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0410-split-array-largest-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0410-split-array-largest-sum](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0410-split-array-largest-sum) |
 <!---LeetCode Topics End-->
