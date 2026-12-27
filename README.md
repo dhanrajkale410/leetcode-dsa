@@ -55,6 +55,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0013-roman-to-integer) |
+| [1021-remove-outermost-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1021-remove-outermost-parentheses) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -71,4 +72,12 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0004-median-of-two-sorted-arrays) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
