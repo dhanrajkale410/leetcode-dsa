@@ -42,6 +42,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0069-sqrtx) |
 ## Newton's Method
 |  |
@@ -84,4 +85,8 @@
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
