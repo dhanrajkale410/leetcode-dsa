@@ -56,6 +56,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0013-roman-to-integer) |
 | [1021-remove-outermost-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -76,8 +77,10 @@
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
