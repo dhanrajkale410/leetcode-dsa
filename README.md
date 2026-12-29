@@ -8,6 +8,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0035-search-insert-position) |
+| [0078-subsets](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0162-find-peak-element) |
@@ -89,4 +90,12 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0050-powx-n) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
