@@ -45,6 +45,7 @@
 | [0013-roman-to-integer](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0069-sqrtx) |
+| [1922-count-good-numbers](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1922-count-good-numbers) |
 ## Newton's Method
 |  |
 | ------- |
@@ -93,6 +94,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/dhanrajkale410/leetcode-dsa/tree/master/1922-count-good-numbers) |
 ## Backtracking
 |  |
 | ------- |
