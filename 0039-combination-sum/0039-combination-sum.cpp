@@ -1,25 +1,25 @@
 class Solution {
 private:
-    void solve(int index,const vector<int> arr,vector<int>& current,int target,vector<vector<int>>& result) {
-        if(index == arr.size()) {
-            if(target == 0) {
-                result.push_back(current);
-            }
+    void solve(int index,const vector<int>& arr,vector<int>& path,int target,vector<vector<int>>& result) {
+        if(target == 0) {
+            result.push_back(path);
             return;
         }
-
-        if(arr[index] <= target) {
-            current.push_back(arr[index]);
-            solve(index,arr,current,target - arr[index],result);
-            current.pop_back();
+        if(index == arr.size()) {
+            return;
         }
-        solve(index+1,arr,current,target,result);
+        if(arr[index] <= target) {
+            path.push_back(arr[index]);
+            solve(index,arr,path,target - arr[index],result);
+            path.pop_back();
+        }
+        solve(index+1,arr,path,target,result);
     }
 public:
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
+        vector<int> path;
         vector<vector<int>> result;
-        vector<int> current;
-        solve(0,candidates,current,target,result);
+        solve(0,candidates,path,target,result);
         return result;
     }
 };
